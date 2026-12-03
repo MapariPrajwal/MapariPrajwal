@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, Prajwal here</h1>
-<h3 align="center">AI Engineer — LLM agents, edge computer vision, explainable models</h3>
+<h3 align="center">AI Engineer building LLM agents, edge computer vision, explainable models</h3>
 
 <p align="center">
   <a href="https://prajwalmapari.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0e75b6?style=flat&logo=vercel&logoColor=white" alt="Portfolio" /></a>
