@@ -2,7 +2,7 @@
 <h3 align="center">AI Engineer — LLM agents, edge computer vision, explainable models</h3>
 
 <p align="center">
-  <a href="https://https://prajwalmapari.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0e75b6?style=flat&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://prajwalmapari.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0e75b6?style=flat&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/prajwalmapari/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://www.kaggle.com/mapariprajwalvilas"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
   <img src="https://komarev.com/ghpvc/?username=MapariPrajwal&label=Profile%20views&color=0e75b6&style=flat" alt="MapariPrajwal" />
@@ -41,7 +41,7 @@ Nano with nothing behind it. 92.7% of licence plates read correctly from live st
 
 ## 🚀 Featured Projects
 
-### 🔹 [portfolio](https://github.com/MapariPrajwal/portfolio) · [live ↗](https://https://prajwalmapari.vercel.app/)
+### 🔹 [portfolio](https://github.com/MapariPrajwal/portfolio) · [live ↗](https://prajwalmapari.vercel.app)
 > Editorial-style personal site with a halftone portrait rendered live in WebGL
 
 - Next.js 16 (App Router, Cache Components), React 19, TypeScript, Tailwind CSS v4
@@ -128,7 +128,7 @@ Nano with nothing behind it. 92.7% of licence plates read correctly from live st
 
 ## 📫 Connect with Me
 
-- 🌐 Portfolio: [portfolio-tawny-omega-47.vercel.app](https://https://prajwalmapari.vercel.app/)
+- 🌐 Portfolio: [prajwalmapari.vercel.app](https://prajwalmapari.vercel.app)
 - 🔗 LinkedIn: [prajwalmapari](https://www.linkedin.com/in/prajwalmapari/)
 - 📊 Kaggle: [mapariprajwalvilas](https://www.kaggle.com/mapariprajwalvilas)
 - 💬 Drop a star ⭐ if you found any repo helpful!
